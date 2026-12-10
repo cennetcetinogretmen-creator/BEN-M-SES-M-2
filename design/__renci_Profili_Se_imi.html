@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Öğrenci Profili Seçimi — Benim Sesim</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="571e9e559e37cd88===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+        'warning': '#8F5100',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#004340',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F5C58',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#A23E18',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1900',
+        'light-tertiary': '#5E2E18',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCD',
+        'light-on-tertiary-container': '#51230E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2DF',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DAE5E3',
+        'light-on-surface-variant': '#3F4947',
+        'light-outline': '#6F7978',
+        'light-outline-variant': '#BEC9C7',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F2F1EE',
+        'light-inverse-primary': '#90D3CD',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#90D3CD',
+        'dark-on-primary': '#003734',
+        'dark-primary-container': '#0F5C58',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59C',
+        'dark-on-secondary': '#5C1900',
+        'dark-secondary-container': '#852A03',
+        'dark-on-secondary-container': '#FFDAD6',
+        'dark-tertiary': '#FFB597',
+        'dark-on-tertiary': '#51230E',
+        'dark-tertiary-container': '#7A442C',
+        'dark-on-tertiary-container': '#FFDBCD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2DF',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2DF',
+        'dark-surface-variant': '#3F4947',
+        'dark-on-surface-variant': '#BEC9C7',
+        'dark-outline': '#899391',
+        'dark-outline-variant': '#3F4947',
+        'dark-inverse-surface': '#E3E2DF',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#226864',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'speech-pulse': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'speech-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'speech-pulse': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col p-6 md:p-8 max-w-5xl mx-auto gap-6">
+
+    <header class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b-2 border-light-outline-variant">
+      <div class="flex items-center gap-3">
+        <a href="../ana-ekran/AnaEkran.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-md bg-light-primary text-light-on-primary border-2 border-light-primary hover:bg-light-primary-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Ana Sayfa</span>
+        </a>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface">Öğrenci Profili Seçimi</h1>
+      </div>
+
+      <a href="../ogretmen-giris/OgretmenGiris.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline-variant hover:border-light-primary">
+        <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">lock</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Öğretmen Girişi</span>
+      </a>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-6">
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+        Kullanılacak öğrenci profilini seçin. Her profil kendi kart düzenine, sık kullandıklarına ve seslendirme ayarlarına sahiptir.
+      </p>
+
+      <div id="profiles-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 items-stretch"></div>
+    </main>
+
+  </div>
+
+  <script data-stitch-original-script="a29166ac5274b984===../../images/iyiyim.jpg|||33f073ff252fc42e===../../images/merhaba.jpg|||142341af759dc5d0===../../images/anlamadim.jpg">
+    const STORAGE_KEY = 'benim_sesim_state_v1';
+    const DEFAULT_PROFILES = [
+      { id: 'p1', name: 'Ahmet K.', grade: '10. Sınıf', maxVisible: 12, speechVolume: 1.0, touchDelayMs: 300, photo: 'https://lh3.googleusercontent.com/aida/ALJJyrCMQiGxhO6iNWG0VJGCj10bAXmIEkA2ufbvzCZz6g3l4NzqagVCJuQzDXKl9MRgfQBsXUfYVh8NUrrdOiTDYBuJYoxm3B09aUQoa8L3vgPYssOcyV4TLMaWTNdNSXWxDr1ORTy2oV8wIsoYOeS_V60BoHXSMuzQIvl1HEXp-di6r63YxF2I5JbinqYUfTCqYSZ8iPEIphRb63n2Zv8cDrR_Nq_QtKt0KX5GuCfl8lPgUA' },
+      { id: 'p2', name: 'Zeynep Y.', grade: '11. Sınıf', maxVisible: 6, speechVolume: 0.9, touchDelayMs: 500, photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAiwgHhhgRQOLuIQobTv6XKdb46W7uAZgROmWGmOyxpiqYSifbDu2M6ozlk0Jn6h61zthBFUX8T-aVz4XVv7v75dQwuioYLcIN882gOnfHSndPdaBF5PHQ2nJ7d5ji9qKNrD8dWmF0U9R4QIgZf1pMTPoOnynf9OP7dVKzIIUkbTkCiJ-khA09RZlfXBhhPFs0jMohtNGuMMSDuEtnKy7G0QkAyxDmKa2XqC-SsVRqYNwE' },
+      { id: 'p3', name: 'Mehmet D.', grade: '9. Sınıf', maxVisible: 4, speechVolume: 1.0, touchDelayMs: 800, photo: 'https://lh3.googleusercontent.com/aida/ALJJyrBB3CJiqSW6mr3tfi86nVXu3osRsZeCW8S0Cx4KyMkA7Dar7_BHeRRD6YXI1ZWAc-fU24monA2srQTwZkOoqK84oFQqxTIPtNpbWY2gj39Nol_s-RYOnJwGAhfHD8bWR0MakrEnWxg51HP8-b-Ib17nVR-6QDDk1jKl_WLOPWf-jyOCcT4h5x_GBLaGDaSkclgpfxpAUZOUuOSLxnx0MqRkrYRFUWUmGqQCIn7UfkZhelcbNg' }
+    ];
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return { activeProfileId: 'p1', profiles: DEFAULT_PROFILES };
+    }
+
+    function selectProfile(id) {
+      const state = loadState();
+      state.activeProfileId = id;
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      window.location.href = '../ana-ekran/AnaEkran.html';
+    }
+
+    function render() {
+      const state = loadState();
+      const profiles = state.profiles && state.profiles.length ? state.profiles : DEFAULT_PROFILES;
+      const grid = document.getElementById('profiles-grid');
+      grid.innerHTML = '';
+
+      profiles.forEach(p => {
+        const isActive = p.id === state.activeProfileId;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = isActive
+          ? 'h-full rounded-md bg-light-surface-container-lowest border-2 border-light-primary ring-4 ring-light-primary p-5 flex flex-col items-center gap-4 text-center'
+          : 'h-full rounded-md bg-light-surface-container-lowest border-2 border-light-outline-variant hover:border-light-primary p-5 flex flex-col items-center gap-4 text-center';
+
+        const avatarBox = document.createElement('div');
+        avatarBox.className = 'w-28 h-28 rounded-full overflow-hidden border-2 border-light-outline-variant bg-light-surface-container flex items-center justify-center';
+        if (p.photo) {
+          const img = document.createElement('img');
+          img.src = p.photo;
+          img.alt = p.name;
+          img.className = 'w-full h-full object-cover';
+          avatarBox.appendChild(img);
+        } else {
+          avatarBox.innerHTML = '<span class="material-symbols-outlined text-display-lg text-light-primary">person</span>';
+        }
+
+        const info = document.createElement('div');
+        info.className = 'flex flex-col gap-1';
+        info.innerHTML = `
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">${p.name}</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${p.grade || 'Özel Eğitim Öğrencisi'}</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary mt-1">${p.maxVisible || 12} kartlık düzen • ${p.touchDelayMs || 300} ms gecikme</span>
+        `;
+
+        const badge = document.createElement('span');
+        badge.className = isActive
+          ? 'px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md'
+          : 'px-3.5 py-1.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md';
+        badge.textContent = isActive ? 'Aktif Profil' : 'Profili Seç';
+
+        btn.appendChild(avatarBox);
+        btn.appendChild(info);
+        btn.appendChild(badge);
+        btn.addEventListener('click', () => selectProfile(p.id));
+        grid.appendChild(btn);
+      });
+    }
+
+    render();
+  </script>
+
+
+</body></html>

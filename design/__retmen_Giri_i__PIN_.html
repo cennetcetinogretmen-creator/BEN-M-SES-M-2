@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Öğretmen Girişi — Benim Sesim</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="571e9e559e37cd88===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+        'warning': '#8F5100',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#004340',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F5C58',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#A23E18',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1900',
+        'light-tertiary': '#5E2E18',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCD',
+        'light-on-tertiary-container': '#51230E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2DF',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DAE5E3',
+        'light-on-surface-variant': '#3F4947',
+        'light-outline': '#6F7978',
+        'light-outline-variant': '#BEC9C7',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F2F1EE',
+        'light-inverse-primary': '#90D3CD',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#90D3CD',
+        'dark-on-primary': '#003734',
+        'dark-primary-container': '#0F5C58',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59C',
+        'dark-on-secondary': '#5C1900',
+        'dark-secondary-container': '#852A03',
+        'dark-on-secondary-container': '#FFDAD6',
+        'dark-tertiary': '#FFB597',
+        'dark-on-tertiary': '#51230E',
+        'dark-tertiary-container': '#7A442C',
+        'dark-on-tertiary-container': '#FFDBCD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2DF',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2DF',
+        'dark-surface-variant': '#3F4947',
+        'dark-on-surface-variant': '#BEC9C7',
+        'dark-outline': '#899391',
+        'dark-outline-variant': '#3F4947',
+        'dark-inverse-surface': '#E3E2DF',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#226864',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'speech-pulse': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'speech-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'speech-pulse': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between p-6 md:p-8 max-w-2xl mx-auto gap-6">
+
+    <header class="flex items-center justify-between gap-4">
+      <a href="../ana-ekran/AnaEkran.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-md bg-light-primary text-light-on-primary border-2 border-light-primary hover:bg-light-primary-container">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Öğrenci Ekranına Dön</span>
+      </a>
+    </header>
+
+    <main class="flex-1 flex flex-col items-center justify-center gap-6">
+      <div class="w-full max-w-md rounded-md bg-light-surface-container-lowest border-2 border-light-outline-variant p-6 md:p-8 flex flex-col items-center gap-6">
+        <div class="w-14 h-14 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">lock</span>
+        </div>
+
+        <div class="text-center flex flex-col gap-1">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Öğretmen Yönetici Girişi</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Öğrencinin ayarlara yanlışlıkla girmesini önlemek için 4 haneli öğretmen PIN kodunu girin.</p>
+        </div>
+
+        <!-- PIN Göstergesi -->
+        <div id="pin-dots" class="flex items-center justify-center gap-4 py-2" aria-label="PIN girişi">
+          <span class="w-5 h-5 rounded-full border-2 border-light-outline bg-light-surface-container"></span>
+          <span class="w-5 h-5 rounded-full border-2 border-light-outline bg-light-surface-container"></span>
+          <span class="w-5 h-5 rounded-full border-2 border-light-outline bg-light-surface-container"></span>
+          <span class="w-5 h-5 rounded-full border-2 border-light-outline bg-light-surface-container"></span>
+        </div>
+
+        <p id="pin-error" class="hidden font-label text-label-md text-light-error">Hatalı PIN kodu. Varsayılan öğretmen PIN: 1234</p>
+
+        <!-- Dokunmatik Tuş Takımı -->
+        <div class="grid grid-cols-3 gap-3 w-full">
+          <button type="button" onclick="pressDigit(&#39;1&#39;)" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container-low hover:border-light-primary font-headline text-headline-md text-light-on-surface">1</button>
+          <button type="button" onclick="pressDigit(&#39;2&#39;)" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container-low hover:border-light-primary font-headline text-headline-md text-light-on-surface">2</button>
+          <button type="button" onclick="pressDigit(&#39;3&#39;)" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container-low hover:border-light-primary font-headline text-headline-md text-light-on-surface">3</button>
+          <button type="button" onclick="pressDigit(&#39;4&#39;)" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container-low hover:border-light-primary font-headline text-headline-md text-light-on-surface">4</button>
+          <button type="button" onclick="pressDigit(&#39;5&#39;)" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container-low hover:border-light-primary font-headline text-headline-md text-light-on-surface">5</button>
+          <button type="button" onclick="pressDigit(&#39;6&#39;)" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container-low hover:border-light-primary font-headline text-headline-md text-light-on-surface">6</button>
+          <button type="button" onclick="pressDigit(&#39;7&#39;)" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container-low hover:border-light-primary font-headline text-headline-md text-light-on-surface">7</button>
+          <button type="button" onclick="pressDigit(&#39;8&#39;)" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container-low hover:border-light-primary font-headline text-headline-md text-light-on-surface">8</button>
+          <button type="button" onclick="pressDigit(&#39;9&#39;)" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container-low hover:border-light-primary font-headline text-headline-md text-light-on-surface">9</button>
+          <button type="button" onclick="clearPin()" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container text-light-on-surface-variant font-label text-label-lg">Temizle</button>
+          <button type="button" onclick="pressDigit(&#39;0&#39;)" class="h-14 rounded-md border-2 border-light-outline-variant bg-light-surface-container-low hover:border-light-primary font-headline text-headline-md text-light-on-surface">0</button>
+          <button type="button" onclick="submitPin()" class="h-14 rounded-md border-2 border-light-primary bg-light-primary text-light-on-primary font-label text-label-lg">Giriş</button>
+        </div>
+
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Varsayılan sınıf içi PIN: <span class="font-mono text-mono-sm text-light-on-surface">1234</span></p>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    let pin = '';
+    const VALID_PIN = '1234';
+
+    function updateDots() {
+      const dots = document.querySelectorAll('#pin-dots span');
+      dots.forEach((dot, i) => {
+        if (i < pin.length) {
+          dot.className = 'w-5 h-5 rounded-full border-2 border-light-primary bg-light-primary';
+        } else {
+          dot.className = 'w-5 h-5 rounded-full border-2 border-light-outline bg-light-surface-container';
+        }
+      });
+    }
+
+    function pressDigit(d) {
+      if (pin.length >= 4) return;
+      pin += d;
+      document.getElementById('pin-error').classList.add('hidden');
+      updateDots();
+      if (pin.length === 4) {
+        setTimeout(submitPin, 150);
+      }
+    }
+
+    function clearPin() {
+      pin = '';
+      document.getElementById('pin-error').classList.add('hidden');
+      updateDots();
+    }
+
+    function submitPin() {
+      if (pin === VALID_PIN) {
+        window.location.href = '../ogretmen-ayarlari/OgretmenAyarlari.html';
+      } else {
+        document.getElementById('pin-error').classList.remove('hidden');
+        pin = '';
+        updateDots();
+      }
+    }
+  </script>
+
+
+</body></html>

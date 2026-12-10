@@ -1,0 +1,6 @@
+{
+  "name": "Benim Sesim",
+  "description": "Özel eğitim öğrencileri için görsel iletişim kartları ve Türkçe seslendirme sunan AAC iletişim uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
