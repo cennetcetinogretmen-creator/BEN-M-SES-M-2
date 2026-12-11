@@ -207,6 +207,10 @@ export function HomeScreen({
       </main>
 
       <RefusalBar activeCardId={activeCardId} onSpeak={onSpeak} />
+
+      <p className="text-center font-label text-label-sm text-light-on-surface-variant">
+        Hazırlayan: Cennet Çetin Koca · Özel Eğitim Öğretmeni
+      </p>
     </div>
   );
 }

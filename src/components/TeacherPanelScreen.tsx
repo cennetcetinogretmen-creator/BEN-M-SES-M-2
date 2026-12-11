@@ -416,6 +416,10 @@ export function TeacherPanelScreen({
           ))}
         </div>
       </section>
+
+      <footer className="pt-4 border-t border-light-outline-variant text-center font-label text-label-sm text-light-on-surface-variant">
+        Benim Sesim · Uygulama Sahibi: Cennet Çetin Koca — Özel Eğitim Öğretmeni
+      </footer>
     </div>
   );
 }
